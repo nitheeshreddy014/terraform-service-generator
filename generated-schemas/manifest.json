@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-24T13:28:23.351655+00:00",
+  "generated_at": "2026-12-01T20:44:11.358577+00:00",
   "providers": {
     "aws": {
       "provider": "aws",
       "namespace": "hashicorp",
       "version": "6.74.0",
-      "generated_at": "2026-11-24T13:27:59.880355+00:00",
+      "generated_at": "2026-12-01T20:43:51.122452+00:00",
       "generation_status": "ok",
       "error": null,
       "available_services": [
@@ -7049,7 +7049,7 @@
       "provider": "azurerm",
       "namespace": "hashicorp",
       "version": "5.15.0",
-      "generated_at": "2026-11-24T13:28:14.730774+00:00",
+      "generated_at": "2026-12-01T20:44:03.607477+00:00",
       "generation_status": "ok",
       "error": null,
       "available_services": [
@@ -9827,7 +9827,7 @@
       "provider": "google",
       "namespace": "hashicorp",
       "version": "8.12.0",
-      "generated_at": "2026-11-24T13:28:18.610006+00:00",
+      "generated_at": "2026-12-01T20:44:07.113759+00:00",
       "generation_status": "ok",
       "error": null,
       "available_services": [
