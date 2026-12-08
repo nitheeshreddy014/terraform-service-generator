@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T20:44:11.358577+00:00",
+  "generated_at": "2026-12-08T14:07:30.649285+00:00",
   "providers": {
     "aws": {
       "provider": "aws",
       "namespace": "hashicorp",
-      "version": "6.74.0",
-      "generated_at": "2026-12-01T20:43:51.122452+00:00",
+      "version": "6.75.0",
+      "generated_at": "2026-12-08T14:07:07.845618+00:00",
       "generation_status": "ok",
       "error": null,
       "available_services": [
@@ -266,6 +266,7 @@
         "connect_routing",
         "connect_security",
         "connect_user",
+        "continuum",
         "controltower",
         "controltower_landing",
         "costoptimizationhub",
@@ -457,6 +458,8 @@
         "emrcontainers_job",
         "emrcontainers_virtual",
         "emrserverless",
+        "eventbridgev2",
+        "eventbridgev2_event",
         "evidently",
         "finspace",
         "finspace_kx",
@@ -1525,7 +1528,7 @@
         },
         "arcregionswitch": {
           "file": "generated-schemas-staging/aws/arcregionswitch.json.gz",
-          "size_gz": 6575,
+          "size_gz": 6640,
           "resource_count": 3
         },
         "arcregionswitch_route53": {
@@ -2468,6 +2471,11 @@
           "size_gz": 5567,
           "resource_count": 6
         },
+        "continuum": {
+          "file": "generated-schemas-staging/aws/continuum.json.gz",
+          "size_gz": 5610,
+          "resource_count": 2
+        },
         "controltower": {
           "file": "generated-schemas-staging/aws/controltower.json.gz",
           "size_gz": 5497,
@@ -2950,7 +2958,7 @@
         },
         "ebs": {
           "file": "generated-schemas-staging/aws/ebs.json.gz",
-          "size_gz": 6168,
+          "size_gz": 6176,
           "resource_count": 15
         },
         "ebs_default": {
@@ -2960,7 +2968,7 @@
         },
         "ebs_encryption": {
           "file": "generated-schemas-staging/aws/ebs_encryption.json.gz",
-          "size_gz": 5033,
+          "size_gz": 5037,
           "resource_count": 2
         },
         "ebs_fast": {
@@ -3421,6 +3429,16 @@
         "emrserverless": {
           "file": "generated-schemas-staging/aws/emrserverless.json.gz",
           "size_gz": 5501,
+          "resource_count": 1
+        },
+        "eventbridgev2": {
+          "file": "generated-schemas-staging/aws/eventbridgev2.json.gz",
+          "size_gz": 5360,
+          "resource_count": 1
+        },
+        "eventbridgev2_event": {
+          "file": "generated-schemas-staging/aws/eventbridgev2_event.json.gz",
+          "size_gz": 5366,
           "resource_count": 1
         },
         "evidently": {
@@ -5350,7 +5368,7 @@
         },
         "redshift": {
           "file": "generated-schemas-staging/aws/redshift.json.gz",
-          "size_gz": 7764,
+          "size_gz": 7771,
           "resource_count": 31
         },
         "redshift_authentication": {
@@ -5385,7 +5403,7 @@
         },
         "redshift_idc": {
           "file": "generated-schemas-staging/aws/redshift_idc.json.gz",
-          "size_gz": 5207,
+          "size_gz": 5214,
           "resource_count": 1
         },
         "redshift_namespace": {
@@ -6570,13 +6588,13 @@
         },
         "timestreaminfluxdb": {
           "file": "generated-schemas-staging/aws/timestreaminfluxdb.json.gz",
-          "size_gz": 7556,
-          "resource_count": 2
+          "size_gz": 8575,
+          "resource_count": 4
         },
         "timestreaminfluxdb_db": {
           "file": "generated-schemas-staging/aws/timestreaminfluxdb_db.json.gz",
-          "size_gz": 7559,
-          "resource_count": 2
+          "size_gz": 8578,
+          "resource_count": 4
         },
         "timestreamquery": {
           "file": "generated-schemas-staging/aws/timestreamquery.json.gz",
@@ -7048,8 +7066,8 @@
     "azurerm": {
       "provider": "azurerm",
       "namespace": "hashicorp",
-      "version": "5.15.0",
-      "generated_at": "2026-12-01T20:44:03.607477+00:00",
+      "version": "5.16.0",
+      "generated_at": "2026-12-08T14:07:22.703631+00:00",
       "generation_status": "ok",
       "error": null,
       "available_services": [
@@ -7518,27 +7536,27 @@
       "services": {
         "aadb2c": {
           "file": "generated-schemas-staging/azurerm/aadb2c.json.gz",
-          "size_gz": 3195,
+          "size_gz": 3240,
           "resource_count": 2
         },
         "active": {
           "file": "generated-schemas-staging/azurerm/active.json.gz",
-          "size_gz": 3431,
+          "size_gz": 4450,
           "resource_count": 4
         },
         "active_directory": {
           "file": "generated-schemas-staging/azurerm/active_directory.json.gz",
-          "size_gz": 3441,
+          "size_gz": 4460,
           "resource_count": 4
         },
         "advanced": {
           "file": "generated-schemas-staging/azurerm/advanced.json.gz",
-          "size_gz": 2806,
+          "size_gz": 2864,
           "resource_count": 1
         },
         "advanced_threat": {
           "file": "generated-schemas-staging/azurerm/advanced_threat.json.gz",
-          "size_gz": 2813,
+          "size_gz": 2871,
           "resource_count": 1
         },
         "advisor": {
@@ -7548,2277 +7566,2277 @@
         },
         "ai": {
           "file": "generated-schemas-staging/azurerm/ai.json.gz",
-          "size_gz": 3064,
+          "size_gz": 3204,
           "resource_count": 2
         },
         "ai_foundry": {
           "file": "generated-schemas-staging/azurerm/ai_foundry.json.gz",
-          "size_gz": 3072,
+          "size_gz": 3212,
           "resource_count": 2
         },
         "analysis": {
           "file": "generated-schemas-staging/azurerm/analysis.json.gz",
-          "size_gz": 3240,
+          "size_gz": 3273,
           "resource_count": 1
         },
         "analysis_services": {
           "file": "generated-schemas-staging/azurerm/analysis_services.json.gz",
-          "size_gz": 3249,
+          "size_gz": 3282,
           "resource_count": 1
         },
         "api": {
           "file": "generated-schemas-staging/azurerm/api.json.gz",
-          "size_gz": 16949,
+          "size_gz": 17150,
           "resource_count": 66
         },
         "api_management": {
           "file": "generated-schemas-staging/azurerm/api_management.json.gz",
-          "size_gz": 16846,
+          "size_gz": 16952,
           "resource_count": 64
         },
         "app": {
           "file": "generated-schemas-staging/azurerm/app.json.gz",
-          "size_gz": 5215,
+          "size_gz": 8465,
           "resource_count": 22
         },
         "app_configuration": {
           "file": "generated-schemas-staging/azurerm/app_configuration.json.gz",
-          "size_gz": 3526,
+          "size_gz": 4312,
           "resource_count": 6
         },
         "app_service": {
           "file": "generated-schemas-staging/azurerm/app_service.json.gz",
-          "size_gz": 4534,
+          "size_gz": 6449,
           "resource_count": 16
         },
         "application": {
           "file": "generated-schemas-staging/azurerm/application.json.gz",
-          "size_gz": 6565,
+          "size_gz": 12030,
           "resource_count": 17
         },
         "application_insights": {
           "file": "generated-schemas-staging/azurerm/application_insights.json.gz",
-          "size_gz": 3727,
+          "size_gz": 5625,
           "resource_count": 9
         },
         "application_load": {
           "file": "generated-schemas-staging/azurerm/application_load.json.gz",
-          "size_gz": 2961,
+          "size_gz": 3142,
           "resource_count": 4
         },
         "application_security": {
           "file": "generated-schemas-staging/azurerm/application_security.json.gz",
-          "size_gz": 2841,
+          "size_gz": 2976,
           "resource_count": 2
         },
         "arc": {
           "file": "generated-schemas-staging/azurerm/arc.json.gz",
-          "size_gz": 4178,
+          "size_gz": 6416,
           "resource_count": 11
         },
         "arc_kubernetes": {
           "file": "generated-schemas-staging/azurerm/arc_kubernetes.json.gz",
-          "size_gz": 3518,
+          "size_gz": 5079,
           "resource_count": 4
         },
         "arc_machine": {
           "file": "generated-schemas-staging/azurerm/arc_machine.json.gz",
-          "size_gz": 3429,
+          "size_gz": 4040,
           "resource_count": 4
         },
         "arc_private": {
           "file": "generated-schemas-staging/azurerm/arc_private.json.gz",
-          "size_gz": 2838,
+          "size_gz": 2934,
           "resource_count": 1
         },
         "arc_resource": {
           "file": "generated-schemas-staging/azurerm/arc_resource.json.gz",
-          "size_gz": 2960,
+          "size_gz": 3178,
           "resource_count": 2
         },
         "attestation": {
           "file": "generated-schemas-staging/azurerm/attestation.json.gz",
-          "size_gz": 2920,
+          "size_gz": 3192,
           "resource_count": 2
         },
         "automanage": {
           "file": "generated-schemas-staging/azurerm/automanage.json.gz",
-          "size_gz": 3144,
+          "size_gz": 3493,
           "resource_count": 1
         },
         "automation": {
           "file": "generated-schemas-staging/azurerm/automation.json.gz",
-          "size_gz": 4787,
+          "size_gz": 7475,
           "resource_count": 36
         },
         "automation_connection": {
           "file": "generated-schemas-staging/azurerm/automation_connection.json.gz",
-          "size_gz": 3011,
+          "size_gz": 3375,
           "resource_count": 5
         },
         "automation_dsc": {
           "file": "generated-schemas-staging/azurerm/automation_dsc.json.gz",
-          "size_gz": 2891,
+          "size_gz": 3057,
           "resource_count": 2
         },
         "automation_hybrid": {
           "file": "generated-schemas-staging/azurerm/automation_hybrid.json.gz",
-          "size_gz": 2905,
+          "size_gz": 3088,
           "resource_count": 2
         },
         "automation_job": {
           "file": "generated-schemas-staging/azurerm/automation_job.json.gz",
-          "size_gz": 2855,
+          "size_gz": 3066,
           "resource_count": 1
         },
         "automation_powershell72": {
           "file": "generated-schemas-staging/azurerm/automation_powershell72.json.gz",
-          "size_gz": 2885,
+          "size_gz": 2979,
           "resource_count": 1
         },
         "automation_python3": {
           "file": "generated-schemas-staging/azurerm/automation_python3.json.gz",
-          "size_gz": 2862,
+          "size_gz": 2978,
           "resource_count": 1
         },
         "automation_runtime": {
           "file": "generated-schemas-staging/azurerm/automation_runtime.json.gz",
-          "size_gz": 2944,
+          "size_gz": 3208,
           "resource_count": 2
         },
         "automation_source": {
           "file": "generated-schemas-staging/azurerm/automation_source.json.gz",
-          "size_gz": 2921,
+          "size_gz": 3077,
           "resource_count": 1
         },
         "automation_variable": {
           "file": "generated-schemas-staging/azurerm/automation_variable.json.gz",
-          "size_gz": 2968,
+          "size_gz": 3131,
           "resource_count": 10
         },
         "availability": {
           "file": "generated-schemas-staging/azurerm/availability.json.gz",
-          "size_gz": 2897,
+          "size_gz": 3097,
           "resource_count": 2
         },
         "backup": {
           "file": "generated-schemas-staging/azurerm/backup.json.gz",
-          "size_gz": 3455,
+          "size_gz": 4660,
           "resource_count": 8
         },
         "backup_container": {
           "file": "generated-schemas-staging/azurerm/backup_container.json.gz",
-          "size_gz": 2813,
+          "size_gz": 3003,
           "resource_count": 1
         },
         "backup_policy": {
           "file": "generated-schemas-staging/azurerm/backup_policy.json.gz",
-          "size_gz": 3350,
+          "size_gz": 4241,
           "resource_count": 5
         },
         "backup_protected": {
           "file": "generated-schemas-staging/azurerm/backup_protected.json.gz",
-          "size_gz": 2895,
+          "size_gz": 3114,
           "resource_count": 2
         },
         "bastion": {
           "file": "generated-schemas-staging/azurerm/bastion.json.gz",
-          "size_gz": 3088,
+          "size_gz": 3467,
           "resource_count": 2
         },
         "batch": {
           "file": "generated-schemas-staging/azurerm/batch.json.gz",
-          "size_gz": 4983,
+          "size_gz": 10651,
           "resource_count": 7
         },
         "billing": {
           "file": "generated-schemas-staging/azurerm/billing.json.gz",
-          "size_gz": 2999,
+          "size_gz": 3347,
           "resource_count": 4
         },
         "billing_account": {
           "file": "generated-schemas-staging/azurerm/billing_account.json.gz",
-          "size_gz": 2920,
+          "size_gz": 3128,
           "resource_count": 1
         },
         "billing_enrollment": {
           "file": "generated-schemas-staging/azurerm/billing_enrollment.json.gz",
-          "size_gz": 2799,
+          "size_gz": 2879,
           "resource_count": 1
         },
         "billing_mca": {
           "file": "generated-schemas-staging/azurerm/billing_mca.json.gz",
-          "size_gz": 2802,
+          "size_gz": 2888,
           "resource_count": 1
         },
         "billing_mpa": {
           "file": "generated-schemas-staging/azurerm/billing_mpa.json.gz",
-          "size_gz": 2791,
+          "size_gz": 2861,
           "resource_count": 1
         },
         "blueprint": {
           "file": "generated-schemas-staging/azurerm/blueprint.json.gz",
-          "size_gz": 3037,
+          "size_gz": 3542,
           "resource_count": 3
         },
         "blueprint_published": {
           "file": "generated-schemas-staging/azurerm/blueprint_published.json.gz",
-          "size_gz": 2851,
+          "size_gz": 2966,
           "resource_count": 1
         },
         "bot": {
           "file": "generated-schemas-staging/azurerm/bot.json.gz",
-          "size_gz": 3646,
+          "size_gz": 5072,
           "resource_count": 14
         },
         "bot_channel": {
           "file": "generated-schemas-staging/azurerm/bot_channel.json.gz",
-          "size_gz": 3348,
+          "size_gz": 4229,
           "resource_count": 10
         },
         "bot_channels": {
           "file": "generated-schemas-staging/azurerm/bot_channels.json.gz",
-          "size_gz": 2964,
+          "size_gz": 3223,
           "resource_count": 1
         },
         "bot_service": {
           "file": "generated-schemas-staging/azurerm/bot_service.json.gz",
-          "size_gz": 2963,
+          "size_gz": 3247,
           "resource_count": 1
         },
         "bot_web": {
           "file": "generated-schemas-staging/azurerm/bot_web.json.gz",
-          "size_gz": 2920,
+          "size_gz": 3125,
           "resource_count": 1
         },
         "capacity": {
           "file": "generated-schemas-staging/azurerm/capacity.json.gz",
-          "size_gz": 2900,
+          "size_gz": 3087,
           "resource_count": 2
         },
         "capacity_reservation": {
           "file": "generated-schemas-staging/azurerm/capacity_reservation.json.gz",
-          "size_gz": 2912,
+          "size_gz": 3099,
           "resource_count": 2
         },
         "cdn": {
           "file": "generated-schemas-staging/azurerm/cdn.json.gz",
-          "size_gz": 5976,
+          "size_gz": 12720,
           "resource_count": 27
         },
         "cdn_endpoint": {
           "file": "generated-schemas-staging/azurerm/cdn_endpoint.json.gz",
-          "size_gz": 3535,
+          "size_gz": 4969,
           "resource_count": 2
         },
         "cdn_frontdoor": {
           "file": "generated-schemas-staging/azurerm/cdn_frontdoor.json.gz",
-          "size_gz": 5439,
+          "size_gz": 10746,
           "resource_count": 23
         },
         "chaos": {
           "file": "generated-schemas-staging/azurerm/chaos.json.gz",
-          "size_gz": 3019,
+          "size_gz": 3577,
           "resource_count": 3
         },
         "chaos_studio": {
           "file": "generated-schemas-staging/azurerm/chaos_studio.json.gz",
-          "size_gz": 3026,
+          "size_gz": 3584,
           "resource_count": 3
         },
         "client": {
           "file": "generated-schemas-staging/azurerm/client.json.gz",
-          "size_gz": 2783,
+          "size_gz": 2840,
           "resource_count": 1
         },
         "cognitive": {
           "file": "generated-schemas-staging/azurerm/cognitive.json.gz",
-          "size_gz": 3945,
+          "size_gz": 5954,
           "resource_count": 14
         },
         "cognitive_account": {
           "file": "generated-schemas-staging/azurerm/cognitive_account.json.gz",
-          "size_gz": 3835,
+          "size_gz": 5391,
           "resource_count": 13
         },
         "communication": {
           "file": "generated-schemas-staging/azurerm/communication.json.gz",
-          "size_gz": 2949,
+          "size_gz": 3096,
           "resource_count": 3
         },
         "communication_service": {
           "file": "generated-schemas-staging/azurerm/communication_service.json.gz",
-          "size_gz": 2957,
+          "size_gz": 3104,
           "resource_count": 3
         },
         "confidential": {
           "file": "generated-schemas-staging/azurerm/confidential.json.gz",
-          "size_gz": 2988,
+          "size_gz": 3224,
           "resource_count": 2
         },
         "consumption": {
           "file": "generated-schemas-staging/azurerm/consumption.json.gz",
-          "size_gz": 3225,
+          "size_gz": 3890,
           "resource_count": 5
         },
         "consumption_budget": {
           "file": "generated-schemas-staging/azurerm/consumption_budget.json.gz",
-          "size_gz": 3232,
+          "size_gz": 3897,
           "resource_count": 5
         },
         "container": {
           "file": "generated-schemas-staging/azurerm/container.json.gz",
-          "size_gz": 10966,
+          "size_gz": 16162,
           "resource_count": 30
         },
         "container_app": {
           "file": "generated-schemas-staging/azurerm/container_app.json.gz",
-          "size_gz": 8692,
+          "size_gz": 10152,
           "resource_count": 13
         },
         "container_connected": {
           "file": "generated-schemas-staging/azurerm/container_connected.json.gz",
-          "size_gz": 2910,
+          "size_gz": 3223,
           "resource_count": 1
         },
         "container_registry": {
           "file": "generated-schemas-staging/azurerm/container_registry.json.gz",
-          "size_gz": 4225,
+          "size_gz": 6363,
           "resource_count": 14
         },
         "cosmosdb": {
           "file": "generated-schemas-staging/azurerm/cosmosdb.json.gz",
-          "size_gz": 5577,
+          "size_gz": 9708,
           "resource_count": 30
         },
         "cosmosdb_cassandra": {
           "file": "generated-schemas-staging/azurerm/cosmosdb_cassandra.json.gz",
-          "size_gz": 3266,
+          "size_gz": 4074,
           "resource_count": 4
         },
         "cosmosdb_gremlin": {
           "file": "generated-schemas-staging/azurerm/cosmosdb_gremlin.json.gz",
-          "size_gz": 3097,
+          "size_gz": 3676,
           "resource_count": 2
         },
         "cosmosdb_mongo": {
           "file": "generated-schemas-staging/azurerm/cosmosdb_mongo.json.gz",
-          "size_gz": 3155,
+          "size_gz": 3731,
           "resource_count": 5
         },
         "cosmosdb_postgresql": {
           "file": "generated-schemas-staging/azurerm/cosmosdb_postgresql.json.gz",
-          "size_gz": 3228,
+          "size_gz": 3420,
           "resource_count": 5
         },
         "cosmosdb_restorable": {
           "file": "generated-schemas-staging/azurerm/cosmosdb_restorable.json.gz",
-          "size_gz": 2865,
+          "size_gz": 2947,
           "resource_count": 1
         },
         "cosmosdb_sql": {
           "file": "generated-schemas-staging/azurerm/cosmosdb_sql.json.gz",
-          "size_gz": 3421,
+          "size_gz": 4603,
           "resource_count": 10
         },
         "cost": {
           "file": "generated-schemas-staging/azurerm/cost.json.gz",
-          "size_gz": 2974,
+          "size_gz": 3451,
           "resource_count": 2
         },
         "cost_anomaly": {
           "file": "generated-schemas-staging/azurerm/cost_anomaly.json.gz",
-          "size_gz": 2856,
+          "size_gz": 3041,
           "resource_count": 1
         },
         "cost_management": {
           "file": "generated-schemas-staging/azurerm/cost_management.json.gz",
-          "size_gz": 2928,
+          "size_gz": 3254,
           "resource_count": 1
         },
         "custom": {
           "file": "generated-schemas-staging/azurerm/custom.json.gz",
-          "size_gz": 2974,
+          "size_gz": 3500,
           "resource_count": 2
         },
         "custom_ip": {
           "file": "generated-schemas-staging/azurerm/custom_ip.json.gz",
-          "size_gz": 2897,
+          "size_gz": 3342,
           "resource_count": 1
         },
         "dashboard": {
           "file": "generated-schemas-staging/azurerm/dashboard.json.gz",
-          "size_gz": 3267,
+          "size_gz": 3967,
           "resource_count": 3
         },
         "dashboard_grafana": {
           "file": "generated-schemas-staging/azurerm/dashboard_grafana.json.gz",
-          "size_gz": 3275,
+          "size_gz": 3975,
           "resource_count": 3
         },
         "data": {
           "file": "generated-schemas-staging/azurerm/data.json.gz",
-          "size_gz": 8238,
+          "size_gz": 17631,
           "resource_count": 85
         },
         "data_factory": {
           "file": "generated-schemas-staging/azurerm/data_factory.json.gz",
-          "size_gz": 6822,
+          "size_gz": 14142,
           "resource_count": 54
         },
         "data_protection": {
           "file": "generated-schemas-staging/azurerm/data_protection.json.gz",
-          "size_gz": 3949,
+          "size_gz": 5591,
           "resource_count": 19
         },
         "data_share": {
           "file": "generated-schemas-staging/azurerm/data_share.json.gz",
-          "size_gz": 3273,
+          "size_gz": 3786,
           "resource_count": 12
         },
         "database": {
           "file": "generated-schemas-staging/azurerm/database.json.gz",
-          "size_gz": 2936,
+          "size_gz": 3203,
           "resource_count": 4
         },
         "database_migration": {
           "file": "generated-schemas-staging/azurerm/database_migration.json.gz",
-          "size_gz": 2946,
+          "size_gz": 3213,
           "resource_count": 4
         },
         "databox": {
           "file": "generated-schemas-staging/azurerm/databox.json.gz",
-          "size_gz": 2964,
+          "size_gz": 3229,
           "resource_count": 2
         },
         "databox_edge": {
           "file": "generated-schemas-staging/azurerm/databox_edge.json.gz",
-          "size_gz": 2969,
+          "size_gz": 3234,
           "resource_count": 2
         },
         "databricks": {
           "file": "generated-schemas-staging/azurerm/databricks.json.gz",
-          "size_gz": 3657,
+          "size_gz": 4980,
           "resource_count": 7
         },
         "databricks_access": {
           "file": "generated-schemas-staging/azurerm/databricks_access.json.gz",
-          "size_gz": 2929,
+          "size_gz": 3078,
           "resource_count": 2
         },
         "databricks_virtual": {
           "file": "generated-schemas-staging/azurerm/databricks_virtual.json.gz",
-          "size_gz": 2900,
+          "size_gz": 3120,
           "resource_count": 1
         },
         "databricks_workspace": {
           "file": "generated-schemas-staging/azurerm/databricks_workspace.json.gz",
-          "size_gz": 3475,
+          "size_gz": 4553,
           "resource_count": 4
         },
         "datadog": {
           "file": "generated-schemas-staging/azurerm/datadog.json.gz",
-          "size_gz": 3156,
+          "size_gz": 3607,
           "resource_count": 3
         },
         "datadog_monitor": {
           "file": "generated-schemas-staging/azurerm/datadog_monitor.json.gz",
-          "size_gz": 3164,
+          "size_gz": 3615,
           "resource_count": 3
         },
         "dedicated": {
           "file": "generated-schemas-staging/azurerm/dedicated.json.gz",
-          "size_gz": 3088,
+          "size_gz": 3509,
           "resource_count": 5
         },
         "dedicated_hardware": {
           "file": "generated-schemas-staging/azurerm/dedicated_hardware.json.gz",
-          "size_gz": 2914,
+          "size_gz": 3058,
           "resource_count": 1
         },
         "dedicated_host": {
           "file": "generated-schemas-staging/azurerm/dedicated_host.json.gz",
-          "size_gz": 2978,
+          "size_gz": 3340,
           "resource_count": 4
         },
         "dev": {
           "file": "generated-schemas-staging/azurerm/dev.json.gz",
-          "size_gz": 4463,
+          "size_gz": 7263,
           "resource_count": 29
         },
         "dev_center": {
           "file": "generated-schemas-staging/azurerm/dev_center.json.gz",
-          "size_gz": 3698,
+          "size_gz": 4674,
           "resource_count": 20
         },
         "dev_test": {
           "file": "generated-schemas-staging/azurerm/dev_test.json.gz",
-          "size_gz": 3659,
+          "size_gz": 5063,
           "resource_count": 9
         },
         "digital": {
           "file": "generated-schemas-staging/azurerm/digital.json.gz",
-          "size_gz": 3140,
+          "size_gz": 3745,
           "resource_count": 6
         },
         "digital_twins": {
           "file": "generated-schemas-staging/azurerm/digital_twins.json.gz",
-          "size_gz": 3146,
+          "size_gz": 3751,
           "resource_count": 6
         },
         "disk": {
           "file": "generated-schemas-staging/azurerm/disk.json.gz",
-          "size_gz": 3006,
+          "size_gz": 3402,
           "resource_count": 4
         },
         "disk_encryption": {
           "file": "generated-schemas-staging/azurerm/disk_encryption.json.gz",
-          "size_gz": 2985,
+          "size_gz": 3356,
           "resource_count": 2
         },
         "dns": {
           "file": "generated-schemas-staging/azurerm/dns.json.gz",
-          "size_gz": 3469,
+          "size_gz": 4595,
           "resource_count": 21
         },
         "dns_a": {
           "file": "generated-schemas-staging/azurerm/dns_a.json.gz",
-          "size_gz": 2886,
+          "size_gz": 3121,
           "resource_count": 2
         },
         "dns_aaaa": {
           "file": "generated-schemas-staging/azurerm/dns_aaaa.json.gz",
-          "size_gz": 2891,
+          "size_gz": 3128,
           "resource_count": 2
         },
         "dns_caa": {
           "file": "generated-schemas-staging/azurerm/dns_caa.json.gz",
-          "size_gz": 2937,
+          "size_gz": 3298,
           "resource_count": 2
         },
         "dns_cname": {
           "file": "generated-schemas-staging/azurerm/dns_cname.json.gz",
-          "size_gz": 2883,
+          "size_gz": 3121,
           "resource_count": 2
         },
         "dns_mx": {
           "file": "generated-schemas-staging/azurerm/dns_mx.json.gz",
-          "size_gz": 2929,
+          "size_gz": 3215,
           "resource_count": 2
         },
         "dns_ns": {
           "file": "generated-schemas-staging/azurerm/dns_ns.json.gz",
-          "size_gz": 2871,
+          "size_gz": 3072,
           "resource_count": 2
         },
         "dns_ptr": {
           "file": "generated-schemas-staging/azurerm/dns_ptr.json.gz",
-          "size_gz": 2879,
+          "size_gz": 3087,
           "resource_count": 2
         },
         "dns_soa": {
           "file": "generated-schemas-staging/azurerm/dns_soa.json.gz",
-          "size_gz": 2871,
+          "size_gz": 3125,
           "resource_count": 1
         },
         "dns_srv": {
           "file": "generated-schemas-staging/azurerm/dns_srv.json.gz",
-          "size_gz": 2956,
+          "size_gz": 3208,
           "resource_count": 2
         },
         "dns_txt": {
           "file": "generated-schemas-staging/azurerm/dns_txt.json.gz",
-          "size_gz": 2919,
+          "size_gz": 3135,
           "resource_count": 2
         },
         "dynatrace": {
           "file": "generated-schemas-staging/azurerm/dynatrace.json.gz",
-          "size_gz": 3254,
+          "size_gz": 3764,
           "resource_count": 3
         },
         "dynatrace_tag": {
           "file": "generated-schemas-staging/azurerm/dynatrace_tag.json.gz",
-          "size_gz": 2905,
+          "size_gz": 3027,
           "resource_count": 1
         },
         "elastic": {
           "file": "generated-schemas-staging/azurerm/elastic.json.gz",
-          "size_gz": 3585,
+          "size_gz": 4515,
           "resource_count": 8
         },
         "elastic_cloud": {
           "file": "generated-schemas-staging/azurerm/elastic_cloud.json.gz",
-          "size_gz": 3063,
+          "size_gz": 3431,
           "resource_count": 2
         },
         "elastic_san": {
           "file": "generated-schemas-staging/azurerm/elastic_san.json.gz",
-          "size_gz": 3365,
+          "size_gz": 4003,
           "resource_count": 6
         },
         "email": {
           "file": "generated-schemas-staging/azurerm/email.json.gz",
-          "size_gz": 3009,
+          "size_gz": 3264,
           "resource_count": 3
         },
         "email_communication": {
           "file": "generated-schemas-staging/azurerm/email_communication.json.gz",
-          "size_gz": 3023,
+          "size_gz": 3278,
           "resource_count": 3
         },
         "eventgrid": {
           "file": "generated-schemas-staging/azurerm/eventgrid.json.gz",
-          "size_gz": 4558,
+          "size_gz": 7028,
           "resource_count": 17
         },
         "eventgrid_domain": {
           "file": "generated-schemas-staging/azurerm/eventgrid_domain.json.gz",
-          "size_gz": 3244,
+          "size_gz": 3709,
           "resource_count": 4
         },
         "eventgrid_event": {
           "file": "generated-schemas-staging/azurerm/eventgrid_event.json.gz",
-          "size_gz": 3453,
+          "size_gz": 4365,
           "resource_count": 1
         },
         "eventgrid_namespace": {
           "file": "generated-schemas-staging/azurerm/eventgrid_namespace.json.gz",
-          "size_gz": 3099,
+          "size_gz": 3478,
           "resource_count": 2
         },
         "eventgrid_partner": {
           "file": "generated-schemas-staging/azurerm/eventgrid_partner.json.gz",
-          "size_gz": 3096,
+          "size_gz": 3425,
           "resource_count": 5
         },
         "eventgrid_system": {
           "file": "generated-schemas-staging/azurerm/eventgrid_system.json.gz",
-          "size_gz": 3625,
+          "size_gz": 4991,
           "resource_count": 3
         },
         "eventhub": {
           "file": "generated-schemas-staging/azurerm/eventhub.json.gz",
-          "size_gz": 3845,
+          "size_gz": 5328,
           "resource_count": 16
         },
         "eventhub_authorization": {
           "file": "generated-schemas-staging/azurerm/eventhub_authorization.json.gz",
-          "size_gz": 2921,
+          "size_gz": 3059,
           "resource_count": 2
         },
         "eventhub_consumer": {
           "file": "generated-schemas-staging/azurerm/eventhub_consumer.json.gz",
-          "size_gz": 2850,
+          "size_gz": 2972,
           "resource_count": 2
         },
         "eventhub_namespace": {
           "file": "generated-schemas-staging/azurerm/eventhub_namespace.json.gz",
-          "size_gz": 3436,
+          "size_gz": 4210,
           "resource_count": 7
         },
         "express": {
           "file": "generated-schemas-staging/azurerm/express.json.gz",
-          "size_gz": 3927,
+          "size_gz": 5255,
           "resource_count": 10
         },
         "express_route": {
           "file": "generated-schemas-staging/azurerm/express_route.json.gz",
-          "size_gz": 3933,
+          "size_gz": 5261,
           "resource_count": 10
         },
         "extended": {
           "file": "generated-schemas-staging/azurerm/extended.json.gz",
-          "size_gz": 2966,
+          "size_gz": 3137,
           "resource_count": 3
         },
         "extended_location": {
           "file": "generated-schemas-staging/azurerm/extended_location.json.gz",
-          "size_gz": 2956,
+          "size_gz": 3078,
           "resource_count": 2
         },
         "fabric": {
           "file": "generated-schemas-staging/azurerm/fabric.json.gz",
-          "size_gz": 2858,
+          "size_gz": 2982,
           "resource_count": 1
         },
         "federated": {
           "file": "generated-schemas-staging/azurerm/federated.json.gz",
-          "size_gz": 2834,
+          "size_gz": 2828,
           "resource_count": 1
         },
         "federated_identity": {
           "file": "generated-schemas-staging/azurerm/federated_identity.json.gz",
-          "size_gz": 2843,
+          "size_gz": 2837,
           "resource_count": 1
         },
         "firewall": {
           "file": "generated-schemas-staging/azurerm/firewall.json.gz",
-          "size_gz": 3962,
+          "size_gz": 5893,
           "resource_count": 8
         },
         "firewall_application": {
           "file": "generated-schemas-staging/azurerm/firewall_application.json.gz",
-          "size_gz": 2928,
+          "size_gz": 3125,
           "resource_count": 1
         },
         "firewall_nat": {
           "file": "generated-schemas-staging/azurerm/firewall_nat.json.gz",
-          "size_gz": 2921,
+          "size_gz": 3162,
           "resource_count": 1
         },
         "firewall_network": {
           "file": "generated-schemas-staging/azurerm/firewall_network.json.gz",
-          "size_gz": 2917,
+          "size_gz": 3189,
           "resource_count": 1
         },
         "firewall_policy": {
           "file": "generated-schemas-staging/azurerm/firewall_policy.json.gz",
-          "size_gz": 3574,
+          "size_gz": 4692,
           "resource_count": 3
         },
         "fluid": {
           "file": "generated-schemas-staging/azurerm/fluid.json.gz",
-          "size_gz": 2953,
+          "size_gz": 3308,
           "resource_count": 1
         },
         "fluid_relay": {
           "file": "generated-schemas-staging/azurerm/fluid_relay.json.gz",
-          "size_gz": 2959,
+          "size_gz": 3314,
           "resource_count": 1
         },
         "frontdoor": {
           "file": "generated-schemas-staging/azurerm/frontdoor.json.gz",
-          "size_gz": 3972,
+          "size_gz": 6152,
           "resource_count": 4
         },
         "frontdoor_custom": {
           "file": "generated-schemas-staging/azurerm/frontdoor_custom.json.gz",
-          "size_gz": 2914,
+          "size_gz": 3109,
           "resource_count": 1
         },
         "frontdoor_firewall": {
           "file": "generated-schemas-staging/azurerm/frontdoor_firewall.json.gz",
-          "size_gz": 3125,
+          "size_gz": 3843,
           "resource_count": 1
         },
         "frontdoor_rules": {
           "file": "generated-schemas-staging/azurerm/frontdoor_rules.json.gz",
-          "size_gz": 2977,
+          "size_gz": 3231,
           "resource_count": 1
         },
         "function": {
           "file": "generated-schemas-staging/azurerm/function.json.gz",
-          "size_gz": 8326,
+          "size_gz": 9382,
           "resource_count": 6
         },
         "function_app": {
           "file": "generated-schemas-staging/azurerm/function_app.json.gz",
-          "size_gz": 8330,
+          "size_gz": 9386,
           "resource_count": 6
         },
         "gallery": {
           "file": "generated-schemas-staging/azurerm/gallery.json.gz",
-          "size_gz": 3053,
+          "size_gz": 3449,
           "resource_count": 2
         },
         "gallery_application": {
           "file": "generated-schemas-staging/azurerm/gallery_application.json.gz",
-          "size_gz": 3065,
+          "size_gz": 3461,
           "resource_count": 2
         },
         "graph": {
           "file": "generated-schemas-staging/azurerm/graph.json.gz",
-          "size_gz": 2837,
+          "size_gz": 2954,
           "resource_count": 2
         },
         "graph_services": {
           "file": "generated-schemas-staging/azurerm/graph_services.json.gz",
-          "size_gz": 2846,
+          "size_gz": 2963,
           "resource_count": 2
         },
         "hdinsight": {
           "file": "generated-schemas-staging/azurerm/hdinsight.json.gz",
-          "size_gz": 4314,
+          "size_gz": 6058,
           "resource_count": 6
         },
         "hdinsight_hadoop": {
           "file": "generated-schemas-staging/azurerm/hdinsight_hadoop.json.gz",
-          "size_gz": 3623,
+          "size_gz": 4606,
           "resource_count": 1
         },
         "hdinsight_hbase": {
           "file": "generated-schemas-staging/azurerm/hdinsight_hbase.json.gz",
-          "size_gz": 3518,
+          "size_gz": 4358,
           "resource_count": 1
         },
         "hdinsight_interactive": {
           "file": "generated-schemas-staging/azurerm/hdinsight_interactive.json.gz",
-          "size_gz": 3546,
+          "size_gz": 4405,
           "resource_count": 1
         },
         "hdinsight_kafka": {
           "file": "generated-schemas-staging/azurerm/hdinsight_kafka.json.gz",
-          "size_gz": 3543,
+          "size_gz": 4491,
           "resource_count": 1
         },
         "hdinsight_spark": {
           "file": "generated-schemas-staging/azurerm/hdinsight_spark.json.gz",
-          "size_gz": 3555,
+          "size_gz": 4427,
           "resource_count": 1
         },
         "healthbot": {
           "file": "generated-schemas-staging/azurerm/healthbot.json.gz",
-          "size_gz": 2833,
+          "size_gz": 2927,
           "resource_count": 1
         },
         "healthcare": {
           "file": "generated-schemas-staging/azurerm/healthcare.json.gz",
-          "size_gz": 3792,
+          "size_gz": 5110,
           "resource_count": 11
         },
         "healthcare_dicom": {
           "file": "generated-schemas-staging/azurerm/healthcare_dicom.json.gz",
-          "size_gz": 3190,
+          "size_gz": 3677,
           "resource_count": 2
         },
         "healthcare_fhir": {
           "file": "generated-schemas-staging/azurerm/healthcare_fhir.json.gz",
-          "size_gz": 3224,
+          "size_gz": 3797,
           "resource_count": 2
         },
         "healthcare_medtech": {
           "file": "generated-schemas-staging/azurerm/healthcare_medtech.json.gz",
-          "size_gz": 3054,
+          "size_gz": 3352,
           "resource_count": 3
         },
         "horizondb": {
           "file": "generated-schemas-staging/azurerm/horizondb.json.gz",
-          "size_gz": 3127,
+          "size_gz": 3523,
           "resource_count": 2
         },
         "horizondb_firewall": {
           "file": "generated-schemas-staging/azurerm/horizondb_firewall.json.gz",
-          "size_gz": 2832,
+          "size_gz": 2883,
           "resource_count": 1
         },
         "image": {
           "file": "generated-schemas-staging/azurerm/image.json.gz",
-          "size_gz": 3066,
+          "size_gz": 3586,
           "resource_count": 2
         },
         "images": {
           "file": "generated-schemas-staging/azurerm/images.json.gz",
-          "size_gz": 2907,
+          "size_gz": 2996,
           "resource_count": 1
         },
         "iot": {
           "file": "generated-schemas-staging/azurerm/iot.json.gz",
-          "size_gz": 3267,
+          "size_gz": 4048,
           "resource_count": 2
         },
         "iot_security": {
           "file": "generated-schemas-staging/azurerm/iot_security.json.gz",
-          "size_gz": 3276,
+          "size_gz": 4057,
           "resource_count": 2
         },
         "iotcentral": {
           "file": "generated-schemas-staging/azurerm/iotcentral.json.gz",
-          "size_gz": 3017,
+          "size_gz": 3362,
           "resource_count": 3
         },
         "iotcentral_application": {
           "file": "generated-schemas-staging/azurerm/iotcentral_application.json.gz",
-          "size_gz": 2990,
+          "size_gz": 3303,
           "resource_count": 2
         },
         "iothub": {
           "file": "generated-schemas-staging/azurerm/iothub.json.gz",
-          "size_gz": 4355,
+          "size_gz": 7605,
           "resource_count": 22
         },
         "iothub_consumer": {
           "file": "generated-schemas-staging/azurerm/iothub_consumer.json.gz",
-          "size_gz": 2820,
+          "size_gz": 2904,
           "resource_count": 1
         },
         "iothub_device": {
           "file": "generated-schemas-staging/azurerm/iothub_device.json.gz",
-          "size_gz": 3000,
+          "size_gz": 3272,
           "resource_count": 2
         },
         "iothub_dps": {
           "file": "generated-schemas-staging/azurerm/iothub_dps.json.gz",
-          "size_gz": 3205,
+          "size_gz": 3929,
           "resource_count": 5
         },
         "iothub_endpoint": {
           "file": "generated-schemas-staging/azurerm/iothub_endpoint.json.gz",
-          "size_gz": 3086,
+          "size_gz": 3711,
           "resource_count": 5
         },
         "iothub_fallback": {
           "file": "generated-schemas-staging/azurerm/iothub_fallback.json.gz",
-          "size_gz": 2841,
+          "size_gz": 3068,
           "resource_count": 1
         },
         "iothub_file": {
           "file": "generated-schemas-staging/azurerm/iothub_file.json.gz",
-          "size_gz": 2885,
+          "size_gz": 3251,
           "resource_count": 1
         },
         "iothub_shared": {
           "file": "generated-schemas-staging/azurerm/iothub_shared.json.gz",
-          "size_gz": 2912,
+          "size_gz": 3180,
           "resource_count": 2
         },
         "ip": {
           "file": "generated-schemas-staging/azurerm/ip.json.gz",
-          "size_gz": 2904,
+          "size_gz": 3164,
           "resource_count": 4
         },
         "ip_group": {
           "file": "generated-schemas-staging/azurerm/ip_group.json.gz",
-          "size_gz": 2885,
+          "size_gz": 3106,
           "resource_count": 3
         },
         "key": {
           "file": "generated-schemas-staging/azurerm/key.json.gz",
-          "size_gz": 4930,
+          "size_gz": 8125,
           "resource_count": 27
         },
         "key_vault": {
           "file": "generated-schemas-staging/azurerm/key_vault.json.gz",
-          "size_gz": 4936,
+          "size_gz": 8131,
           "resource_count": 27
         },
         "kubernetes": {
           "file": "generated-schemas-staging/azurerm/kubernetes.json.gz",
-          "size_gz": 8205,
+          "size_gz": 20506,
           "resource_count": 17
         },
         "kubernetes_automatic": {
           "file": "generated-schemas-staging/azurerm/kubernetes_automatic.json.gz",
-          "size_gz": 3545,
+          "size_gz": 4603,
           "resource_count": 2
         },
         "kubernetes_cluster": {
           "file": "generated-schemas-staging/azurerm/kubernetes_cluster.json.gz",
-          "size_gz": 6993,
+          "size_gz": 16811,
           "resource_count": 7
         },
         "kubernetes_fleet": {
           "file": "generated-schemas-staging/azurerm/kubernetes_fleet.json.gz",
-          "size_gz": 3098,
+          "size_gz": 3401,
           "resource_count": 5
         },
         "kubernetes_flux": {
           "file": "generated-schemas-staging/azurerm/kubernetes_flux.json.gz",
-          "size_gz": 3250,
+          "size_gz": 4281,
           "resource_count": 1
         },
         "kubernetes_node": {
           "file": "generated-schemas-staging/azurerm/kubernetes_node.json.gz",
-          "size_gz": 2816,
+          "size_gz": 2886,
           "resource_count": 1
         },
         "kubernetes_service": {
           "file": "generated-schemas-staging/azurerm/kubernetes_service.json.gz",
-          "size_gz": 2831,
+          "size_gz": 3047,
           "resource_count": 1
         },
         "kusto": {
           "file": "generated-schemas-staging/azurerm/kusto.json.gz",
-          "size_gz": 3976,
+          "size_gz": 6499,
           "resource_count": 14
         },
         "kusto_attached": {
           "file": "generated-schemas-staging/azurerm/kusto_attached.json.gz",
-          "size_gz": 2958,
+          "size_gz": 3353,
           "resource_count": 1
         },
         "kusto_cluster": {
           "file": "generated-schemas-staging/azurerm/kusto_cluster.json.gz",
-          "size_gz": 3358,
+          "size_gz": 4287,
           "resource_count": 5
         },
         "kusto_cosmosdb": {
           "file": "generated-schemas-staging/azurerm/kusto_cosmosdb.json.gz",
-          "size_gz": 2858,
+          "size_gz": 3079,
           "resource_count": 1
         },
         "kusto_database": {
           "file": "generated-schemas-staging/azurerm/kusto_database.json.gz",
-          "size_gz": 2937,
+          "size_gz": 3325,
           "resource_count": 3
         },
         "kusto_eventgrid": {
           "file": "generated-schemas-staging/azurerm/kusto_eventgrid.json.gz",
-          "size_gz": 2936,
+          "size_gz": 3330,
           "resource_count": 1
         },
         "kusto_eventhub": {
           "file": "generated-schemas-staging/azurerm/kusto_eventhub.json.gz",
-          "size_gz": 2927,
+          "size_gz": 3333,
           "resource_count": 1
         },
         "kusto_iothub": {
           "file": "generated-schemas-staging/azurerm/kusto_iothub.json.gz",
-          "size_gz": 2927,
+          "size_gz": 3338,
           "resource_count": 1
         },
         "lb": {
           "file": "generated-schemas-staging/azurerm/lb.json.gz",
-          "size_gz": 3751,
+          "size_gz": 5622,
           "resource_count": 12
         },
         "lb_backend": {
           "file": "generated-schemas-staging/azurerm/lb_backend.json.gz",
-          "size_gz": 3083,
+          "size_gz": 3423,
           "resource_count": 3
         },
         "lb_nat": {
           "file": "generated-schemas-staging/azurerm/lb_nat.json.gz",
-          "size_gz": 2965,
+          "size_gz": 3464,
           "resource_count": 2
         },
         "lb_outbound": {
           "file": "generated-schemas-staging/azurerm/lb_outbound.json.gz",
-          "size_gz": 2951,
+          "size_gz": 3259,
           "resource_count": 2
         },
         "lighthouse": {
           "file": "generated-schemas-staging/azurerm/lighthouse.json.gz",
-          "size_gz": 3044,
+          "size_gz": 3690,
           "resource_count": 2
         },
         "linux": {
           "file": "generated-schemas-staging/azurerm/linux.json.gz",
-          "size_gz": 25818,
+          "size_gz": 33387,
           "resource_count": 8
         },
         "linux_function": {
           "file": "generated-schemas-staging/azurerm/linux_function.json.gz",
-          "size_gz": 14897,
+          "size_gz": 16550,
           "resource_count": 3
         },
         "linux_virtual": {
           "file": "generated-schemas-staging/azurerm/linux_virtual.json.gz",
-          "size_gz": 4503,
+          "size_gz": 9000,
           "resource_count": 2
         },
         "linux_web": {
           "file": "generated-schemas-staging/azurerm/linux_web.json.gz",
-          "size_gz": 12980,
+          "size_gz": 14939,
           "resource_count": 3
         },
         "load": {
           "file": "generated-schemas-staging/azurerm/load.json.gz",
-          "size_gz": 2996,
+          "size_gz": 3225,
           "resource_count": 2
         },
         "local": {
           "file": "generated-schemas-staging/azurerm/local.json.gz",
-          "size_gz": 2966,
+          "size_gz": 3257,
           "resource_count": 2
         },
         "local_network": {
           "file": "generated-schemas-staging/azurerm/local_network.json.gz",
-          "size_gz": 2974,
+          "size_gz": 3265,
           "resource_count": 2
         },
         "location": {
           "file": "generated-schemas-staging/azurerm/location.json.gz",
-          "size_gz": 2824,
+          "size_gz": 2849,
           "resource_count": 1
         },
         "log": {
           "file": "generated-schemas-staging/azurerm/log.json.gz",
-          "size_gz": 3948,
+          "size_gz": 5929,
           "resource_count": 18
         },
         "log_analytics": {
           "file": "generated-schemas-staging/azurerm/log_analytics.json.gz",
-          "size_gz": 3958,
+          "size_gz": 5939,
           "resource_count": 18
         },
         "logic": {
           "file": "generated-schemas-staging/azurerm/logic.json.gz",
-          "size_gz": 5249,
+          "size_gz": 8028,
           "resource_count": 19
         },
         "logic_app": {
           "file": "generated-schemas-staging/azurerm/logic_app.json.gz",
-          "size_gz": 5253,
+          "size_gz": 8032,
           "resource_count": 19
         },
         "machine": {
           "file": "generated-schemas-staging/azurerm/machine.json.gz",
-          "size_gz": 3923,
-          "resource_count": 12
+          "size_gz": 4338,
+          "resource_count": 14
         },
         "machine_learning": {
           "file": "generated-schemas-staging/azurerm/machine_learning.json.gz",
-          "size_gz": 3932,
-          "resource_count": 12
+          "size_gz": 4347,
+          "resource_count": 14
         },
         "maintenance": {
           "file": "generated-schemas-staging/azurerm/maintenance.json.gz",
-          "size_gz": 3308,
+          "size_gz": 3393,
           "resource_count": 6
         },
         "maintenance_assignment": {
           "file": "generated-schemas-staging/azurerm/maintenance_assignment.json.gz",
-          "size_gz": 2973,
+          "size_gz": 2993,
           "resource_count": 4
         },
         "managed": {
           "file": "generated-schemas-staging/azurerm/managed.json.gz",
-          "size_gz": 5244,
+          "size_gz": 8479,
           "resource_count": 16
         },
         "managed_application": {
           "file": "generated-schemas-staging/azurerm/managed_application.json.gz",
-          "size_gz": 3087,
+          "size_gz": 3231,
           "resource_count": 3
         },
         "managed_devops": {
           "file": "generated-schemas-staging/azurerm/managed_devops.json.gz",
-          "size_gz": 3722,
+          "size_gz": 3874,
           "resource_count": 2
         },
         "managed_disk": {
           "file": "generated-schemas-staging/azurerm/managed_disk.json.gz",
-          "size_gz": 3371,
+          "size_gz": 4972,
           "resource_count": 3
         },
         "managed_lustre": {
           "file": "generated-schemas-staging/azurerm/managed_lustre.json.gz",
-          "size_gz": 3059,
+          "size_gz": 3619,
           "resource_count": 1
         },
         "managed_redis": {
           "file": "generated-schemas-staging/azurerm/managed_redis.json.gz",
-          "size_gz": 3363,
+          "size_gz": 4513,
           "resource_count": 5
         },
         "management": {
           "file": "generated-schemas-staging/azurerm/management.json.gz",
-          "size_gz": 3483,
+          "size_gz": 5131,
           "resource_count": 10
         },
         "management_group": {
           "file": "generated-schemas-staging/azurerm/management_group.json.gz",
-          "size_gz": 3461,
+          "size_gz": 5041,
           "resource_count": 9
         },
         "maps": {
           "file": "generated-schemas-staging/azurerm/maps.json.gz",
-          "size_gz": 2978,
+          "size_gz": 3361,
           "resource_count": 2
         },
         "marketplace": {
           "file": "generated-schemas-staging/azurerm/marketplace.json.gz",
-          "size_gz": 2970,
+          "size_gz": 3356,
           "resource_count": 3
         },
         "marketplace_role": {
           "file": "generated-schemas-staging/azurerm/marketplace_role.json.gz",
-          "size_gz": 2879,
+          "size_gz": 3174,
           "resource_count": 1
         },
         "mongo": {
           "file": "generated-schemas-staging/azurerm/mongo.json.gz",
-          "size_gz": 3219,
+          "size_gz": 3755,
           "resource_count": 3
         },
         "mongo_cluster": {
           "file": "generated-schemas-staging/azurerm/mongo_cluster.json.gz",
-          "size_gz": 3227,
+          "size_gz": 3763,
           "resource_count": 3
         },
         "monitor": {
           "file": "generated-schemas-staging/azurerm/monitor.json.gz",
-          "size_gz": 7292,
+          "size_gz": 14783,
           "resource_count": 26
         },
         "monitor_aad": {
           "file": "generated-schemas-staging/azurerm/monitor_aad.json.gz",
-          "size_gz": 2861,
+          "size_gz": 3027,
           "resource_count": 1
         },
         "monitor_action": {
           "file": "generated-schemas-staging/azurerm/monitor_action.json.gz",
-          "size_gz": 3449,
+          "size_gz": 4253,
           "resource_count": 2
         },
         "monitor_activity": {
           "file": "generated-schemas-staging/azurerm/monitor_activity.json.gz",
-          "size_gz": 3083,
+          "size_gz": 3721,
           "resource_count": 1
         },
         "monitor_alert": {
           "file": "generated-schemas-staging/azurerm/monitor_alert.json.gz",
-          "size_gz": 3337,
+          "size_gz": 4078,
           "resource_count": 3
         },
         "monitor_autoscale": {
           "file": "generated-schemas-staging/azurerm/monitor_autoscale.json.gz",
-          "size_gz": 3243,
+          "size_gz": 4359,
           "resource_count": 1
         },
         "monitor_data": {
           "file": "generated-schemas-staging/azurerm/monitor_data.json.gz",
-          "size_gz": 3998,
+          "size_gz": 5564,
           "resource_count": 5
         },
         "monitor_diagnostic": {
           "file": "generated-schemas-staging/azurerm/monitor_diagnostic.json.gz",
-          "size_gz": 2962,
+          "size_gz": 3374,
           "resource_count": 2
         },
         "monitor_metric": {
           "file": "generated-schemas-staging/azurerm/monitor_metric.json.gz",
-          "size_gz": 3229,
+          "size_gz": 3839,
           "resource_count": 1
         },
         "monitor_private": {
           "file": "generated-schemas-staging/azurerm/monitor_private.json.gz",
-          "size_gz": 2878,
+          "size_gz": 2969,
           "resource_count": 2
         },
         "monitor_scheduled": {
           "file": "generated-schemas-staging/azurerm/monitor_scheduled.json.gz",
-          "size_gz": 3644,
+          "size_gz": 5296,
           "resource_count": 5
         },
         "monitor_smart": {
           "file": "generated-schemas-staging/azurerm/monitor_smart.json.gz",
-          "size_gz": 2938,
+          "size_gz": 3192,
           "resource_count": 1
         },
         "mssql": {
           "file": "generated-schemas-staging/azurerm/mssql.json.gz",
-          "size_gz": 6639,
+          "size_gz": 14633,
           "resource_count": 38
         },
         "mssql_database": {
           "file": "generated-schemas-staging/azurerm/mssql_database.json.gz",
-          "size_gz": 3619,
+          "size_gz": 5535,
           "resource_count": 4
         },
         "mssql_failover": {
           "file": "generated-schemas-staging/azurerm/mssql_failover.json.gz",
-          "size_gz": 2992,
+          "size_gz": 3213,
           "resource_count": 2
         },
         "mssql_firewall": {
           "file": "generated-schemas-staging/azurerm/mssql_firewall.json.gz",
-          "size_gz": 2821,
+          "size_gz": 2909,
           "resource_count": 1
         },
         "mssql_job": {
           "file": "generated-schemas-staging/azurerm/mssql_job.json.gz",
-          "size_gz": 3207,
+          "size_gz": 3774,
           "resource_count": 6
         },
         "mssql_managed": {
           "file": "generated-schemas-staging/azurerm/mssql_managed.json.gz",
-          "size_gz": 3961,
+          "size_gz": 6097,
           "resource_count": 10
         },
         "mssql_outbound": {
           "file": "generated-schemas-staging/azurerm/mssql_outbound.json.gz",
-          "size_gz": 2807,
+          "size_gz": 2883,
           "resource_count": 1
         },
         "mssql_server": {
           "file": "generated-schemas-staging/azurerm/mssql_server.json.gz",
-          "size_gz": 3576,
+          "size_gz": 5252,
           "resource_count": 8
         },
         "mssql_virtual": {
           "file": "generated-schemas-staging/azurerm/mssql_virtual.json.gz",
-          "size_gz": 3813,
+          "size_gz": 5105,
           "resource_count": 4
         },
         "mysql": {
           "file": "generated-schemas-staging/azurerm/mysql.json.gz",
-          "size_gz": 3537,
+          "size_gz": 4596,
           "resource_count": 6
         },
         "mysql_flexible": {
           "file": "generated-schemas-staging/azurerm/mysql_flexible.json.gz",
-          "size_gz": 3546,
+          "size_gz": 4605,
           "resource_count": 6
         },
         "nat": {
           "file": "generated-schemas-staging/azurerm/nat.json.gz",
-          "size_gz": 2954,
+          "size_gz": 3251,
           "resource_count": 4
         },
         "nat_gateway": {
           "file": "generated-schemas-staging/azurerm/nat_gateway.json.gz",
-          "size_gz": 2962,
+          "size_gz": 3259,
           "resource_count": 4
         },
         "netapp": {
           "file": "generated-schemas-staging/azurerm/netapp.json.gz",
-          "size_gz": 6571,
+          "size_gz": 10659,
           "resource_count": 26
         },
         "netapp_account": {
           "file": "generated-schemas-staging/azurerm/netapp_account.json.gz",
-          "size_gz": 3930,
+          "size_gz": 4216,
           "resource_count": 4
         },
         "netapp_backup": {
           "file": "generated-schemas-staging/azurerm/netapp_backup.json.gz",
-          "size_gz": 2927,
+          "size_gz": 3115,
           "resource_count": 4
         },
         "netapp_snapshot": {
           "file": "generated-schemas-staging/azurerm/netapp_snapshot.json.gz",
-          "size_gz": 3081,
+          "size_gz": 3510,
           "resource_count": 4
         },
         "netapp_volume": {
           "file": "generated-schemas-staging/azurerm/netapp_volume.json.gz",
-          "size_gz": 5087,
+          "size_gz": 7855,
           "resource_count": 12
         },
         "network": {
           "file": "generated-schemas-staging/azurerm/network.json.gz",
-          "size_gz": 5708,
+          "size_gz": 10277,
           "resource_count": 48
         },
         "network_connection": {
           "file": "generated-schemas-staging/azurerm/network_connection.json.gz",
-          "size_gz": 3205,
+          "size_gz": 3810,
           "resource_count": 1
         },
         "network_ddos": {
           "file": "generated-schemas-staging/azurerm/network_ddos.json.gz",
-          "size_gz": 2847,
+          "size_gz": 3021,
           "resource_count": 2
         },
         "network_function": {
           "file": "generated-schemas-staging/azurerm/network_function.json.gz",
-          "size_gz": 2948,
+          "size_gz": 3093,
           "resource_count": 2
         },
         "network_interface": {
           "file": "generated-schemas-staging/azurerm/network_interface.json.gz",
-          "size_gz": 3337,
+          "size_gz": 4276,
           "resource_count": 7
         },
         "network_manager": {
           "file": "generated-schemas-staging/azurerm/network_manager.json.gz",
-          "size_gz": 3948,
+          "size_gz": 5413,
           "resource_count": 22
         },
         "network_security": {
           "file": "generated-schemas-staging/azurerm/network_security.json.gz",
-          "size_gz": 3244,
+          "size_gz": 4199,
           "resource_count": 9
         },
         "network_service": {
           "file": "generated-schemas-staging/azurerm/network_service.json.gz",
-          "size_gz": 2826,
+          "size_gz": 3036,
           "resource_count": 1
         },
         "network_watcher": {
           "file": "generated-schemas-staging/azurerm/network_watcher.json.gz",
-          "size_gz": 3011,
+          "size_gz": 3331,
           "resource_count": 3
         },
         "new": {
           "file": "generated-schemas-staging/azurerm/new.json.gz",
-          "size_gz": 3073,
+          "size_gz": 3413,
           "resource_count": 2
         },
         "new_relic": {
           "file": "generated-schemas-staging/azurerm/new_relic.json.gz",
-          "size_gz": 3079,
+          "size_gz": 3419,
           "resource_count": 2
         },
         "nginx": {
           "file": "generated-schemas-staging/azurerm/nginx.json.gz",
-          "size_gz": 3612,
+          "size_gz": 4466,
           "resource_count": 8
         },
         "nginx_api": {
           "file": "generated-schemas-staging/azurerm/nginx_api.json.gz",
-          "size_gz": 2850,
+          "size_gz": 3108,
           "resource_count": 2
         },
         "notification": {
           "file": "generated-schemas-staging/azurerm/notification.json.gz",
-          "size_gz": 3200,
+          "size_gz": 3919,
           "resource_count": 5
         },
         "notification_hub": {
           "file": "generated-schemas-staging/azurerm/notification_hub.json.gz",
-          "size_gz": 3204,
+          "size_gz": 3923,
           "resource_count": 5
         },
         "oracle": {
           "file": "generated-schemas-staging/azurerm/oracle.json.gz",
-          "size_gz": 6615,
+          "size_gz": 14236,
           "resource_count": 26
         },
         "oracle_adbs": {
           "file": "generated-schemas-staging/azurerm/oracle_adbs.json.gz",
-          "size_gz": 2823,
+          "size_gz": 2838,
           "resource_count": 2
         },
         "oracle_autonomous": {
           "file": "generated-schemas-staging/azurerm/oracle_autonomous.json.gz",
-          "size_gz": 4466,
+          "size_gz": 8524,
           "resource_count": 11
         },
         "oracle_cloud": {
           "file": "generated-schemas-staging/azurerm/oracle_cloud.json.gz",
-          "size_gz": 3568,
+          "size_gz": 5582,
           "resource_count": 2
         },
         "oracle_database": {
           "file": "generated-schemas-staging/azurerm/oracle_database.json.gz",
-          "size_gz": 2912,
+          "size_gz": 3034,
           "resource_count": 1
         },
         "oracle_db": {
           "file": "generated-schemas-staging/azurerm/oracle_db.json.gz",
-          "size_gz": 3293,
+          "size_gz": 3390,
           "resource_count": 3
         },
         "oracle_exadata": {
           "file": "generated-schemas-staging/azurerm/oracle_exadata.json.gz",
-          "size_gz": 3421,
+          "size_gz": 4547,
           "resource_count": 2
         },
         "oracle_exascale": {
           "file": "generated-schemas-staging/azurerm/oracle_exascale.json.gz",
-          "size_gz": 3069,
+          "size_gz": 3490,
           "resource_count": 2
         },
         "oracle_gi": {
           "file": "generated-schemas-staging/azurerm/oracle_gi.json.gz",
-          "size_gz": 2816,
+          "size_gz": 2912,
           "resource_count": 1
         },
         "oracle_resource": {
           "file": "generated-schemas-staging/azurerm/oracle_resource.json.gz",
-          "size_gz": 2852,
+          "size_gz": 3038,
           "resource_count": 2
         },
         "orchestrated": {
           "file": "generated-schemas-staging/azurerm/orchestrated.json.gz",
-          "size_gz": 4437,
+          "size_gz": 7922,
           "resource_count": 2
         },
         "orchestrated_virtual": {
           "file": "generated-schemas-staging/azurerm/orchestrated_virtual.json.gz",
-          "size_gz": 4445,
+          "size_gz": 7930,
           "resource_count": 2
         },
         "palo": {
           "file": "generated-schemas-staging/azurerm/palo.json.gz",
-          "size_gz": 3938,
+          "size_gz": 5493,
           "resource_count": 15
         },
         "palo_alto": {
           "file": "generated-schemas-staging/azurerm/palo_alto.json.gz",
-          "size_gz": 3943,
+          "size_gz": 5498,
           "resource_count": 15
         },
         "pim": {
           "file": "generated-schemas-staging/azurerm/pim.json.gz",
-          "size_gz": 3190,
+          "size_gz": 3304,
           "resource_count": 2
         },
         "pim_active": {
           "file": "generated-schemas-staging/azurerm/pim_active.json.gz",
-          "size_gz": 3103,
+          "size_gz": 3097,
           "resource_count": 1
         },
         "pim_eligible": {
           "file": "generated-schemas-staging/azurerm/pim_eligible.json.gz",
-          "size_gz": 3129,
+          "size_gz": 3240,
           "resource_count": 1
         },
         "platform": {
           "file": "generated-schemas-staging/azurerm/platform.json.gz",
-          "size_gz": 2796,
+          "size_gz": 2876,
           "resource_count": 1
         },
         "playwright": {
           "file": "generated-schemas-staging/azurerm/playwright.json.gz",
-          "size_gz": 2853,
+          "size_gz": 3144,
           "resource_count": 2
         },
         "point": {
           "file": "generated-schemas-staging/azurerm/point.json.gz",
-          "size_gz": 3012,
+          "size_gz": 3417,
           "resource_count": 1
         },
         "point_to": {
           "file": "generated-schemas-staging/azurerm/point_to.json.gz",
-          "size_gz": 3015,
+          "size_gz": 3420,
           "resource_count": 1
         },
         "policy": {
           "file": "generated-schemas-staging/azurerm/policy.json.gz",
-          "size_gz": 3443,
+          "size_gz": 4519,
           "resource_count": 8
         },
         "policy_definition": {
           "file": "generated-schemas-staging/azurerm/policy_definition.json.gz",
-          "size_gz": 2941,
+          "size_gz": 3382,
           "resource_count": 3
         },
         "policy_set": {
           "file": "generated-schemas-staging/azurerm/policy_set.json.gz",
-          "size_gz": 3075,
+          "size_gz": 3388,
           "resource_count": 2
         },
         "policy_virtual": {
           "file": "generated-schemas-staging/azurerm/policy_virtual.json.gz",
-          "size_gz": 2967,
+          "size_gz": 3335,
           "resource_count": 2
         },
         "portal": {
           "file": "generated-schemas-staging/azurerm/portal.json.gz",
-          "size_gz": 2900,
+          "size_gz": 3164,
           "resource_count": 3
         },
         "portal_tenant": {
           "file": "generated-schemas-staging/azurerm/portal_tenant.json.gz",
-          "size_gz": 2803,
+          "size_gz": 2860,
           "resource_count": 1
         },
         "postgresql": {
           "file": "generated-schemas-staging/azurerm/postgresql.json.gz",
-          "size_gz": 3643,
+          "size_gz": 5061,
           "resource_count": 8
         },
         "postgresql_flexible": {
           "file": "generated-schemas-staging/azurerm/postgresql_flexible.json.gz",
-          "size_gz": 3652,
+          "size_gz": 5070,
           "resource_count": 8
         },
         "powerbi": {
           "file": "generated-schemas-staging/azurerm/powerbi.json.gz",
-          "size_gz": 2839,
+          "size_gz": 2997,
           "resource_count": 1
         },
         "private": {
           "file": "generated-schemas-staging/azurerm/private.json.gz",
-          "size_gz": 4415,
+          "size_gz": 7379,
           "resource_count": 37
         },
         "private_dns": {
           "file": "generated-schemas-staging/azurerm/private_dns.json.gz",
-          "size_gz": 3821,
+          "size_gz": 5261,
           "resource_count": 31
         },
         "private_endpoint": {
           "file": "generated-schemas-staging/azurerm/private_endpoint.json.gz",
-          "size_gz": 3213,
+          "size_gz": 4052,
           "resource_count": 3
         },
         "private_link": {
           "file": "generated-schemas-staging/azurerm/private_link.json.gz",
-          "size_gz": 3147,
+          "size_gz": 3757,
           "resource_count": 3
         },
         "proximity": {
           "file": "generated-schemas-staging/azurerm/proximity.json.gz",
-          "size_gz": 2860,
+          "size_gz": 3067,
           "resource_count": 2
         },
         "proximity_placement": {
           "file": "generated-schemas-staging/azurerm/proximity_placement.json.gz",
-          "size_gz": 2870,
+          "size_gz": 3077,
           "resource_count": 2
         },
         "public": {
           "file": "generated-schemas-staging/azurerm/public.json.gz",
-          "size_gz": 3264,
+          "size_gz": 4205,
           "resource_count": 6
         },
         "public_ip": {
           "file": "generated-schemas-staging/azurerm/public_ip.json.gz",
-          "size_gz": 3110,
+          "size_gz": 3926,
           "resource_count": 4
         },
         "public_maintenance": {
           "file": "generated-schemas-staging/azurerm/public_maintenance.json.gz",
-          "size_gz": 2867,
+          "size_gz": 2861,
           "resource_count": 1
         },
         "purview": {
           "file": "generated-schemas-staging/azurerm/purview.json.gz",
-          "size_gz": 3019,
+          "size_gz": 3281,
           "resource_count": 1
         },
         "qumulo": {
           "file": "generated-schemas-staging/azurerm/qumulo.json.gz",
-          "size_gz": 2870,
+          "size_gz": 3063,
           "resource_count": 1
         },
         "qumulo_file": {
           "file": "generated-schemas-staging/azurerm/qumulo_file.json.gz",
-          "size_gz": 2875,
+          "size_gz": 3068,
           "resource_count": 1
         },
         "recovery": {
           "file": "generated-schemas-staging/azurerm/recovery.json.gz",
-          "size_gz": 3169,
+          "size_gz": 3854,
           "resource_count": 3
         },
         "recovery_services": {
           "file": "generated-schemas-staging/azurerm/recovery_services.json.gz",
-          "size_gz": 3178,
+          "size_gz": 3863,
           "resource_count": 3
         },
         "redhat": {
           "file": "generated-schemas-staging/azurerm/redhat.json.gz",
-          "size_gz": 3242,
+          "size_gz": 4170,
           "resource_count": 1
         },
         "redhat_openshift": {
           "file": "generated-schemas-staging/azurerm/redhat_openshift.json.gz",
-          "size_gz": 3252,
+          "size_gz": 4180,
           "resource_count": 1
         },
         "redis": {
           "file": "generated-schemas-staging/azurerm/redis.json.gz",
-          "size_gz": 3708,
+          "size_gz": 5250,
           "resource_count": 6
         },
         "redis_cache": {
           "file": "generated-schemas-staging/azurerm/redis_cache.json.gz",
-          "size_gz": 3606,
+          "size_gz": 5016,
           "resource_count": 4
         },
         "redis_firewall": {
           "file": "generated-schemas-staging/azurerm/redis_firewall.json.gz",
-          "size_gz": 2829,
+          "size_gz": 2912,
           "resource_count": 1
         },
         "redis_linked": {
           "file": "generated-schemas-staging/azurerm/redis_linked.json.gz",
-          "size_gz": 2860,
+          "size_gz": 3000,
           "resource_count": 1
         },
         "relay": {
           "file": "generated-schemas-staging/azurerm/relay.json.gz",
-          "size_gz": 3020,
+          "size_gz": 3554,
           "resource_count": 5
         },
         "relay_hybrid": {
           "file": "generated-schemas-staging/azurerm/relay_hybrid.json.gz",
-          "size_gz": 2927,
+          "size_gz": 3151,
           "resource_count": 2
         },
         "relay_namespace": {
           "file": "generated-schemas-staging/azurerm/relay_namespace.json.gz",
-          "size_gz": 2953,
+          "size_gz": 3286,
           "resource_count": 3
         },
         "resource": {
           "file": "generated-schemas-staging/azurerm/resource.json.gz",
-          "size_gz": 4009,
+          "size_gz": 6475,
           "resource_count": 18
         },
         "resource_deployment": {
           "file": "generated-schemas-staging/azurerm/resource_deployment.json.gz",
-          "size_gz": 3073,
+          "size_gz": 3787,
           "resource_count": 2
         },
         "resource_group": {
           "file": "generated-schemas-staging/azurerm/resource_group.json.gz",
-          "size_gz": 3554,
+          "size_gz": 5152,
           "resource_count": 9
         },
         "resource_management": {
           "file": "generated-schemas-staging/azurerm/resource_management.json.gz",
-          "size_gz": 2874,
+          "size_gz": 3087,
           "resource_count": 2
         },
         "resource_policy": {
           "file": "generated-schemas-staging/azurerm/resource_policy.json.gz",
-          "size_gz": 3146,
+          "size_gz": 4138,
           "resource_count": 3
         },
         "resource_provider": {
           "file": "generated-schemas-staging/azurerm/resource_provider.json.gz",
-          "size_gz": 2835,
+          "size_gz": 2887,
           "resource_count": 2
         },
         "resources": {
           "file": "generated-schemas-staging/azurerm/resources.json.gz",
-          "size_gz": 2833,
+          "size_gz": 3104,
           "resource_count": 1
         },
         "role": {
           "file": "generated-schemas-staging/azurerm/role.json.gz",
-          "size_gz": 4072,
+          "size_gz": 5157,
           "resource_count": 6
         },
         "role_management": {
           "file": "generated-schemas-staging/azurerm/role_management.json.gz",
-          "size_gz": 3733,
+          "size_gz": 3940,
           "resource_count": 2
         },
         "route": {
           "file": "generated-schemas-staging/azurerm/route.json.gz",
-          "size_gz": 3273,
+          "size_gz": 4074,
           "resource_count": 8
         },
         "route_server": {
           "file": "generated-schemas-staging/azurerm/route_server.json.gz",
-          "size_gz": 2954,
+          "size_gz": 3220,
           "resource_count": 2
         },
         "search": {
           "file": "generated-schemas-staging/azurerm/search.json.gz",
-          "size_gz": 3337,
+          "size_gz": 4352,
           "resource_count": 4
         },
         "search_service": {
           "file": "generated-schemas-staging/azurerm/search_service.json.gz",
-          "size_gz": 3283,
+          "size_gz": 4187,
           "resource_count": 3
         },
         "search_shared": {
           "file": "generated-schemas-staging/azurerm/search_shared.json.gz",
-          "size_gz": 2850,
+          "size_gz": 2967,
           "resource_count": 1
         },
         "security": {
           "file": "generated-schemas-staging/azurerm/security.json.gz",
-          "size_gz": 3459,
+          "size_gz": 4973,
           "resource_count": 10
         },
         "security_center": {
           "file": "generated-schemas-staging/azurerm/security_center.json.gz",
-          "size_gz": 3466,
+          "size_gz": 4980,
           "resource_count": 10
         },
         "sentinel": {
           "file": "generated-schemas-staging/azurerm/sentinel.json.gz",
-          "size_gz": 5356,
+          "size_gz": 9069,
           "resource_count": 35
         },
         "sentinel_alert": {
           "file": "generated-schemas-staging/azurerm/sentinel_alert.json.gz",
-          "size_gz": 3917,
+          "size_gz": 5495,
           "resource_count": 11
         },
         "sentinel_automation": {
           "file": "generated-schemas-staging/azurerm/sentinel_automation.json.gz",
-          "size_gz": 2989,
+          "size_gz": 3413,
           "resource_count": 1
         },
         "sentinel_data": {
           "file": "generated-schemas-staging/azurerm/sentinel_data.json.gz",
-          "size_gz": 3261,
+          "size_gz": 3972,
           "resource_count": 18
         },
         "sentinel_log": {
           "file": "generated-schemas-staging/azurerm/sentinel_log.json.gz",
-          "size_gz": 2808,
+          "size_gz": 2824,
           "resource_count": 1
         },
         "sentinel_threat": {
           "file": "generated-schemas-staging/azurerm/sentinel_threat.json.gz",
-          "size_gz": 3140,
+          "size_gz": 3550,
           "resource_count": 1
         },
         "sentinel_watchlist": {
           "file": "generated-schemas-staging/azurerm/sentinel_watchlist.json.gz",
-          "size_gz": 2895,
+          "size_gz": 3048,
           "resource_count": 2
         },
         "service": {
           "file": "generated-schemas-staging/azurerm/service.json.gz",
-          "size_gz": 3994,
+          "size_gz": 6305,
           "resource_count": 4
         },
         "service_fabric": {
           "file": "generated-schemas-staging/azurerm/service_fabric.json.gz",
-          "size_gz": 3811,
+          "size_gz": 5800,
           "resource_count": 2
         },
         "servicebus": {
           "file": "generated-schemas-staging/azurerm/servicebus.json.gz",
-          "size_gz": 4103,
+          "size_gz": 6891,
           "resource_count": 18
         },
         "servicebus_namespace": {
           "file": "generated-schemas-staging/azurerm/servicebus_namespace.json.gz",
-          "size_gz": 3369,
+          "size_gz": 4432,
           "resource_count": 7
         },
         "servicebus_queue": {
           "file": "generated-schemas-staging/azurerm/servicebus_queue.json.gz",
-          "size_gz": 3227,
+          "size_gz": 4231,
           "resource_count": 4
         },
         "servicebus_subscription": {
           "file": "generated-schemas-staging/azurerm/servicebus_subscription.json.gz",
-          "size_gz": 3189,
+          "size_gz": 3989,
           "resource_count": 3
         },
         "servicebus_topic": {
           "file": "generated-schemas-staging/azurerm/servicebus_topic.json.gz",
-          "size_gz": 3156,
+          "size_gz": 3874,
           "resource_count": 4
         },
         "shared": {
           "file": "generated-schemas-staging/azurerm/shared.json.gz",
-          "size_gz": 3767,
+          "size_gz": 5131,
           "resource_count": 7
         },
         "shared_image": {
           "file": "generated-schemas-staging/azurerm/shared_image.json.gz",
-          "size_gz": 3773,
+          "size_gz": 5137,
           "resource_count": 7
         },
         "signalr": {
           "file": "generated-schemas-staging/azurerm/signalr.json.gz",
-          "size_gz": 3587,
+          "size_gz": 4610,
           "resource_count": 6
         },
         "signalr_service": {
           "file": "generated-schemas-staging/azurerm/signalr_service.json.gz",
-          "size_gz": 3534,
+          "size_gz": 4445,
           "resource_count": 5
         },
         "signalr_shared": {
           "file": "generated-schemas-staging/azurerm/signalr_shared.json.gz",
-          "size_gz": 2852,
+          "size_gz": 2988,
           "resource_count": 1
         },
         "site": {
           "file": "generated-schemas-staging/azurerm/site.json.gz",
-          "size_gz": 4163,
+          "size_gz": 6365,
           "resource_count": 18
         },
         "site_recovery": {
           "file": "generated-schemas-staging/azurerm/site_recovery.json.gz",
-          "size_gz": 4172,
+          "size_gz": 6374,
           "resource_count": 18
         },
         "snapshot": {
           "file": "generated-schemas-staging/azurerm/snapshot.json.gz",
-          "size_gz": 3098,
+          "size_gz": 3551,
           "resource_count": 2
         },
         "source": {
           "file": "generated-schemas-staging/azurerm/source.json.gz",
-          "size_gz": 2820,
+          "size_gz": 2846,
           "resource_count": 2
         },
         "source_control": {
           "file": "generated-schemas-staging/azurerm/source_control.json.gz",
-          "size_gz": 2828,
+          "size_gz": 2854,
           "resource_count": 2
         },
         "spring": {
           "file": "generated-schemas-staging/azurerm/spring.json.gz",
-          "size_gz": 5697,
+          "size_gz": 11294,
           "resource_count": 32
         },
         "spring_cloud": {
           "file": "generated-schemas-staging/azurerm/spring_cloud.json.gz",
-          "size_gz": 5703,
+          "size_gz": 11300,
           "resource_count": 32
         },
         "ssh": {
           "file": "generated-schemas-staging/azurerm/ssh.json.gz",
-          "size_gz": 2826,
+          "size_gz": 3027,
           "resource_count": 2
         },
         "ssh_public": {
           "file": "generated-schemas-staging/azurerm/ssh_public.json.gz",
-          "size_gz": 2833,
+          "size_gz": 3034,
           "resource_count": 2
         },
         "stack": {
           "file": "generated-schemas-staging/azurerm/stack.json.gz",
-          "size_gz": 4112,
+          "size_gz": 6596,
           "resource_count": 10
         },
         "stack_hci": {
           "file": "generated-schemas-staging/azurerm/stack_hci.json.gz",
-          "size_gz": 4116,
+          "size_gz": 6600,
           "resource_count": 10
         },
         "static": {
           "file": "generated-schemas-staging/azurerm/static.json.gz",
-          "size_gz": 3201,
+          "size_gz": 3695,
           "resource_count": 4
         },
         "static_web": {
           "file": "generated-schemas-staging/azurerm/static_web.json.gz",
-          "size_gz": 3205,
+          "size_gz": 3699,
           "resource_count": 4
         },
         "storage": {
           "file": "generated-schemas-staging/azurerm/storage.json.gz",
-          "size_gz": 7722,
+          "size_gz": 16223,
           "resource_count": 49
         },
         "storage_account": {
           "file": "generated-schemas-staging/azurerm/storage_account.json.gz",
-          "size_gz": 5065,
+          "size_gz": 9471,
           "resource_count": 11
         },
         "storage_blob": {
           "file": "generated-schemas-staging/azurerm/storage_blob.json.gz",
-          "size_gz": 3148,
+          "size_gz": 4025,
           "resource_count": 3
         },
         "storage_container": {
           "file": "generated-schemas-staging/azurerm/storage_container.json.gz",
-          "size_gz": 3006,
+          "size_gz": 3480,
           "resource_count": 3
         },
         "storage_data": {
           "file": "generated-schemas-staging/azurerm/storage_data.json.gz",
-          "size_gz": 2930,
+          "size_gz": 3267,
           "resource_count": 2
         },
         "storage_discovery": {
           "file": "generated-schemas-staging/azurerm/storage_discovery.json.gz",
-          "size_gz": 2897,
+          "size_gz": 3214,
           "resource_count": 1
         },
         "storage_encryption": {
           "file": "generated-schemas-staging/azurerm/storage_encryption.json.gz",
-          "size_gz": 2856,
+          "size_gz": 2975,
           "resource_count": 2
         },
         "storage_management": {
           "file": "generated-schemas-staging/azurerm/storage_management.json.gz",
-          "size_gz": 3305,
+          "size_gz": 3743,
           "resource_count": 2
         },
         "storage_mover": {
           "file": "generated-schemas-staging/azurerm/storage_mover.json.gz",
-          "size_gz": 3022,
+          "size_gz": 3390,
           "resource_count": 6
         },
         "storage_object": {
           "file": "generated-schemas-staging/azurerm/storage_object.json.gz",
-          "size_gz": 2917,
+          "size_gz": 3069,
           "resource_count": 1
         },
         "storage_share": {
           "file": "generated-schemas-staging/azurerm/storage_share.json.gz",
-          "size_gz": 3102,
+          "size_gz": 3654,
           "resource_count": 4
         },
         "storage_sync": {
           "file": "generated-schemas-staging/azurerm/storage_sync.json.gz",
-          "size_gz": 3056,
+          "size_gz": 3475,
           "resource_count": 6
         },
         "storage_table": {
           "file": "generated-schemas-staging/azurerm/storage_table.json.gz",
-          "size_gz": 3070,
+          "size_gz": 3463,
           "resource_count": 5
         },
         "stream": {
           "file": "generated-schemas-staging/azurerm/stream.json.gz",
-          "size_gz": 4268,
+          "size_gz": 7849,
           "resource_count": 24
         },
         "stream_analytics": {
           "file": "generated-schemas-staging/azurerm/stream_analytics.json.gz",
-          "size_gz": 4278,
+          "size_gz": 7859,
           "resource_count": 24
         },
         "subnet": {
           "file": "generated-schemas-staging/azurerm/subnet.json.gz",
-          "size_gz": 3260,
+          "size_gz": 4009,
           "resource_count": 6
         },
         "subnet_nat": {
           "file": "generated-schemas-staging/azurerm/subnet_nat.json.gz",
-          "size_gz": 2803,
+          "size_gz": 2880,
           "resource_count": 1
         },
         "subnet_network": {
           "file": "generated-schemas-staging/azurerm/subnet_network.json.gz",
-          "size_gz": 2808,
+          "size_gz": 2885,
           "resource_count": 1
         },
         "subnet_route": {
           "file": "generated-schemas-staging/azurerm/subnet_route.json.gz",
-          "size_gz": 2803,
+          "size_gz": 2881,
           "resource_count": 1
         },
         "subnet_service": {
           "file": "generated-schemas-staging/azurerm/subnet_service.json.gz",
-          "size_gz": 2871,
+          "size_gz": 3058,
           "resource_count": 1
         },
         "subscription": {
           "file": "generated-schemas-staging/azurerm/subscription.json.gz",
-          "size_gz": 3689,
+          "size_gz": 5395,
           "resource_count": 9
         },
         "subscription_cost": {
           "file": "generated-schemas-staging/azurerm/subscription_cost.json.gz",
-          "size_gz": 3067,
+          "size_gz": 3457,
           "resource_count": 2
         },
         "subscription_policy": {
           "file": "generated-schemas-staging/azurerm/subscription_policy.json.gz",
-          "size_gz": 3154,
+          "size_gz": 4142,
           "resource_count": 3
         },
         "subscription_template": {
           "file": "generated-schemas-staging/azurerm/subscription_template.json.gz",
-          "size_gz": 2888,
+          "size_gz": 3089,
           "resource_count": 2
         },
         "subscriptions": {
           "file": "generated-schemas-staging/azurerm/subscriptions.json.gz",
-          "size_gz": 2871,
+          "size_gz": 2977,
           "resource_count": 1
         },
         "synapse": {
           "file": "generated-schemas-staging/azurerm/synapse.json.gz",
-          "size_gz": 4496,
+          "size_gz": 7921,
           "resource_count": 23
         },
         "synapse_firewall": {
           "file": "generated-schemas-staging/azurerm/synapse_firewall.json.gz",
-          "size_gz": 2833,
+          "size_gz": 2909,
           "resource_count": 1
         },
         "synapse_integration": {
           "file": "generated-schemas-staging/azurerm/synapse_integration.json.gz",
-          "size_gz": 2923,
+          "size_gz": 3128,
           "resource_count": 2
         },
         "synapse_linked": {
           "file": "generated-schemas-staging/azurerm/synapse_linked.json.gz",
-          "size_gz": 2901,
+          "size_gz": 3621,
           "resource_count": 1
         },
         "synapse_managed": {
           "file": "generated-schemas-staging/azurerm/synapse_managed.json.gz",
-          "size_gz": 2847,
+          "size_gz": 2971,
           "resource_count": 1
         },
         "synapse_private": {
           "file": "generated-schemas-staging/azurerm/synapse_private.json.gz",
-          "size_gz": 2827,
+          "size_gz": 2911,
           "resource_count": 1
         },
         "synapse_role": {
           "file": "generated-schemas-staging/azurerm/synapse_role.json.gz",
-          "size_gz": 2833,
+          "size_gz": 2943,
           "resource_count": 1
         },
         "synapse_spark": {
           "file": "generated-schemas-staging/azurerm/synapse_spark.json.gz",
-          "size_gz": 3035,
+          "size_gz": 3332,
           "resource_count": 1
         },
         "synapse_sql": {
           "file": "generated-schemas-staging/azurerm/synapse_sql.json.gz",
-          "size_gz": 3351,
+          "size_gz": 4480,
           "resource_count": 7
         },
         "synapse_workspace": {
           "file": "generated-schemas-staging/azurerm/synapse_workspace.json.gz",
-          "size_gz": 3565,
+          "size_gz": 5038,
           "resource_count": 8
         },
         "system": {
           "file": "generated-schemas-staging/azurerm/system.json.gz",
-          "size_gz": 3355,
+          "size_gz": 3892,
           "resource_count": 8
         },
         "system_center": {
           "file": "generated-schemas-staging/azurerm/system_center.json.gz",
-          "size_gz": 3362,
+          "size_gz": 3899,
           "resource_count": 8
         },
         "template": {
           "file": "generated-schemas-staging/azurerm/template.json.gz",
-          "size_gz": 2806,
+          "size_gz": 2918,
           "resource_count": 1
         },
         "template_spec": {
           "file": "generated-schemas-staging/azurerm/template_spec.json.gz",
-          "size_gz": 2811,
+          "size_gz": 2923,
           "resource_count": 1
         },
         "tenant": {
           "file": "generated-schemas-staging/azurerm/tenant.json.gz",
-          "size_gz": 2863,
+          "size_gz": 3083,
           "resource_count": 2
         },
         "tenant_template": {
           "file": "generated-schemas-staging/azurerm/tenant_template.json.gz",
-          "size_gz": 2872,
+          "size_gz": 3092,
           "resource_count": 2
         },
         "traffic": {
           "file": "generated-schemas-staging/azurerm/traffic.json.gz",
-          "size_gz": 3343,
+          "size_gz": 4668,
           "resource_count": 6
         },
         "traffic_manager": {
           "file": "generated-schemas-staging/azurerm/traffic_manager.json.gz",
-          "size_gz": 3351,
+          "size_gz": 4676,
           "resource_count": 6
         },
         "trusted": {
           "file": "generated-schemas-staging/azurerm/trusted.json.gz",
-          "size_gz": 2853,
+          "size_gz": 2975,
           "resource_count": 2
         },
         "trusted_signing": {
           "file": "generated-schemas-staging/azurerm/trusted_signing.json.gz",
-          "size_gz": 2861,
+          "size_gz": 2983,
           "resource_count": 2
         },
         "user": {
           "file": "generated-schemas-staging/azurerm/user.json.gz",
-          "size_gz": 2869,
+          "size_gz": 2947,
           "resource_count": 2
         },
         "user_assigned": {
           "file": "generated-schemas-staging/azurerm/user_assigned.json.gz",
-          "size_gz": 2878,
+          "size_gz": 2956,
           "resource_count": 2
         },
         "video": {
           "file": "generated-schemas-staging/azurerm/video.json.gz",
-          "size_gz": 2907,
+          "size_gz": 3092,
           "resource_count": 1
         },
         "video_indexer": {
           "file": "generated-schemas-staging/azurerm/video_indexer.json.gz",
-          "size_gz": 2915,
+          "size_gz": 3100,
           "resource_count": 1
         },
         "virtual": {
           "file": "generated-schemas-staging/azurerm/virtual.json.gz",
-          "size_gz": 8818,
+          "size_gz": 22809,
           "resource_count": 50
         },
         "virtual_desktop": {
           "file": "generated-schemas-staging/azurerm/virtual_desktop.json.gz",
-          "size_gz": 3741,
+          "size_gz": 6283,
           "resource_count": 11
         },
         "virtual_hub": {
           "file": "generated-schemas-staging/azurerm/virtual_hub.json.gz",
-          "size_gz": 3576,
+          "size_gz": 4715,
           "resource_count": 11
         },
         "virtual_machine": {
           "file": "generated-schemas-staging/azurerm/virtual_machine.json.gz",
-          "size_gz": 5180,
+          "size_gz": 11057,
           "resource_count": 16
         },
         "virtual_network": {
           "file": "generated-schemas-staging/azurerm/virtual_network.json.gz",
-          "size_gz": 4706,
+          "size_gz": 8654,
           "resource_count": 10
         },
         "vmware": {
           "file": "generated-schemas-staging/azurerm/vmware.json.gz",
-          "size_gz": 3248,
+          "size_gz": 3857,
           "resource_count": 5
         },
         "vmware_express": {
           "file": "generated-schemas-staging/azurerm/vmware_express.json.gz",
-          "size_gz": 2842,
+          "size_gz": 2911,
           "resource_count": 1
         },
         "vmware_netapp": {
           "file": "generated-schemas-staging/azurerm/vmware_netapp.json.gz",
-          "size_gz": 2813,
+          "size_gz": 2882,
           "resource_count": 1
         },
         "vmware_private": {
           "file": "generated-schemas-staging/azurerm/vmware_private.json.gz",
-          "size_gz": 3136,
+          "size_gz": 3575,
           "resource_count": 2
         },
         "vpn": {
           "file": "generated-schemas-staging/azurerm/vpn.json.gz",
-          "size_gz": 4134,
+          "size_gz": 6132,
           "resource_count": 8
         },
         "vpn_gateway": {
           "file": "generated-schemas-staging/azurerm/vpn_gateway.json.gz",
-          "size_gz": 3581,
+          "size_gz": 4792,
           "resource_count": 4
         },
         "vpn_server": {
           "file": "generated-schemas-staging/azurerm/vpn_server.json.gz",
-          "size_gz": 3324,
+          "size_gz": 3845,
           "resource_count": 3
         },
         "web": {
           "file": "generated-schemas-staging/azurerm/web.json.gz",
-          "size_gz": 4539,
+          "size_gz": 6600,
           "resource_count": 13
         },
         "web_app": {
           "file": "generated-schemas-staging/azurerm/web_app.json.gz",
-          "size_gz": 3123,
+          "size_gz": 3119,
           "resource_count": 2
         },
         "web_application": {
           "file": "generated-schemas-staging/azurerm/web_application.json.gz",
-          "size_gz": 3419,
+          "size_gz": 4279,
           "resource_count": 2
         },
         "web_pubsub": {
           "file": "generated-schemas-staging/azurerm/web_pubsub.json.gz",
-          "size_gz": 3621,
+          "size_gz": 4908,
           "resource_count": 9
         },
         "windows": {
           "file": "generated-schemas-staging/azurerm/windows.json.gz",
-          "size_gz": 26147,
+          "size_gz": 34023,
           "resource_count": 8
         },
         "windows_function": {
           "file": "generated-schemas-staging/azurerm/windows_function.json.gz",
-          "size_gz": 14619,
+          "size_gz": 16062,
           "resource_count": 3
         },
         "windows_virtual": {
           "file": "generated-schemas-staging/azurerm/windows_virtual.json.gz",
-          "size_gz": 4571,
+          "size_gz": 9262,
           "resource_count": 2
         },
         "windows_web": {
           "file": "generated-schemas-staging/azurerm/windows_web.json.gz",
-          "size_gz": 13481,
+          "size_gz": 15628,
           "resource_count": 3
         },
         "workloads": {
           "file": "generated-schemas-staging/azurerm/workloads.json.gz",
-          "size_gz": 3494,
+          "size_gz": 4312,
           "resource_count": 3
         },
         "workloads_sap": {
           "file": "generated-schemas-staging/azurerm/workloads_sap.json.gz",
-          "size_gz": 3498,
+          "size_gz": 4316,
           "resource_count": 3
         }
       }
@@ -9827,7 +9845,7 @@
       "provider": "google",
       "namespace": "hashicorp",
       "version": "8.12.0",
-      "generated_at": "2026-12-01T20:44:07.113759+00:00",
+      "generated_at": "2026-12-08T14:07:26.004125+00:00",
       "generation_status": "ok",
       "error": null,
       "available_services": [
